@@ -1,0 +1,30 @@
+2026-12-16T22:40:12.29215200255-22:40:12 **** Build of configuration Debug for project spi_sensor_AS ****
+000-make all 
+000-make --no-print-directory pre-build
+000-a9-linaro-pre-build-step
+000- 
+000-make --no-print-directory main-build
+000-Building file: ../src/helloworld.c
+000-Invoking: ARM v7 gcc compiler
+000-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I/home/cart/Desktop/SPI_Design/spi_ctrl_soc_AS_vitis/spi_platform_AS/export/spi_platform_AS/sw/spi_platform_AS/standalone_domain/bspinclude/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+000-Finished building: ../src/helloworld.c
+000- 
+000-Building file: ../src/platform.c
+000-Invoking: ARM v7 gcc compiler
+000-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I/home/cart/Desktop/SPI_Design/spi_ctrl_soc_AS_vitis/spi_platform_AS/export/spi_platform_AS/sw/spi_platform_AS/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+000-Finished building: ../src/platform.c
+000- 
+000-Building target: spi_sensor_AS.elf
+000-Invoking: ARM v7 gcc linker
+000-arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L/home/cart/Desktop/SPI_Design/spi_ctrl_soc_AS_vitis/spi_platform_AS/export/spi_platform_AS/sw/spi_platform_AS/standalone_domain/bsplib/lib -o "spi_sensor_AS.elf" ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+000-Finished building target: spi_sensor_AS.elf
+000- 
+000-Invoking: ARM v7 Print Size
+000-arm-none-eabi-size spi_sensor_AS.elf  |tee "spi_sensor_AS.elf.size"
+000-   text	   data	    bss	    dec	    hex	filename
+000-  75287	   2552	  22640	 100479	  1887f	spi_sensor_AS.elf
+000-Finished building: spi_sensor_AS.elf.size
+000- 
+00255-
+22:40:12 Build Finished (took 518ms)
+
